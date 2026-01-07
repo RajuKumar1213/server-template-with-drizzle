@@ -1,0 +1,27 @@
+{
+  "name": "messbook",
+  "version": "1.0.0",
+  "description": "This is the advance mess/canteen subscription and meal mark system. ",
+  "license": "ISC",
+  "author": "Rajiv Vishwakarma",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "drizzle:generate": "npx drizzle-kit generate",
+    "drizzle:push": "npx drizzle-kit push"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.8"
+  }
+}
